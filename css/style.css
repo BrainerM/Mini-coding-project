@@ -1,0 +1,21 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #374151; /* bg-gray-700 */
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #4B5563; /* bg-gray-600 */
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #6B7280; /* bg-gray-500 */
+}

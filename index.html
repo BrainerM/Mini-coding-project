@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+    <main class="flex items-center justify-center min-h-screen p-4">
+        <div class="bg-gray-800 p-8 rounded-lg shadow-lg w-full max-w-xl">
+            <h1 class="text-3xl font-bold mb-6 text-center">Todo List</h1>
+
+            <form id="todo-form" class="flex flex-col md:flex-row gap-4 mb-6">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="Add a todo..."
+                    class="flex-grow p-2 rounded-md bg-gray-700 border border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                    required
+                />
+                <input
+                    type="date"
+                    id="due-date-input"
+                    class="p-2 rounded-md bg-gray-700 border border-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                />
+                <button
+                    type="submit"
+                    class="bg-blue-400 hover:bg-blue-500 text-gray-900 font-bold p-2 rounded-md transition duration-200"
+                >
+                    +
+                </button>
+            </form>
+
+            <div class="flex justify-between items-center mb-6">
+                <button id="filter-btn" class="bg-black hover:bg-gray-800 text-white font-bold py-2 px-4 rounded-md">
+                    FILTER
+                </button>
+                <button id="delete-all-btn" class="bg-blue-400 hover:bg-blue-500 text-gray-900 font-bold py-2 px-4 rounded-md">
+                    DELETE ALL
+                </button>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="min-w-full bg-gray-700 rounded-md">
+                    <thead>
+                        <tr class="text-left bg-gray-600">
+                            <th class="p-4 rounded-tl-md">TASK</th>
+                            <th class="p-4">DUE DATE</th>
+                            <th class="p-4">STATUS</th>
+                            <th class="p-4 rounded-tr-md text-right">ACTIONS</th>
+                        </tr>
+                    </thead>
+                    <tbody id="task-list">
+                        <tr id="no-task-message">
+                            <td colspan="4" class="p-4 text-center text-gray-400 italic">No task found</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
